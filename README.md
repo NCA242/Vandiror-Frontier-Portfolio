@@ -39,6 +39,7 @@ Explore the environment → Encounter enemies → Manage abilities and positioni
 ## Gameplay Systems
 
 ### 1. Combat & Ability Design
+![Combat Gameplay](screenshots/pic1.png)
 ![Combat Gameplay](screenshots/pc4.png)
 
 | Ability | Intended Function |
