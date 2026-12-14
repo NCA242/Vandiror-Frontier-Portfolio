@@ -1,6 +1,8 @@
 
 # Vandiror: Frontier
 
+![Vandiror Frontier — Promotional Artwork](screenshots/banner.png)
+
 ### Game Design & Development Case Study
 
 A solo-developed 3D top-down action-survival game featuring MOBA-inspired combat, ability-based gameplay, and a low-poly recreation of Hanoi University.
