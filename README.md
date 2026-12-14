@@ -1,7 +1,7 @@
 
 # Vandiror: Frontier
 
-![Vandiror Frontier — Promotional Artwork](screenshots/banner.png)
+![Vandiror Frontier — Promotional Artwork](screenshots/Banner.png)
 
 ### Game Design & Development Case Study
 
