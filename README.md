@@ -39,6 +39,7 @@ Explore the environment → Encounter enemies → Manage abilities and positioni
 ## Gameplay Systems
 
 ### 1. Combat & Ability Design
+![Combat Gameplay](screenshots/pc4.png)
 
 | Ability | Intended Function |
 |---|---|
@@ -52,6 +53,9 @@ Explore the environment → Encounter enemies → Manage abilities and positioni
 The combat system was designed around complementary abilities, encouraging players to consider positioning, cooldowns, and attack opportunities.
 
 ### 2. Enemy Design
+![Boss Encounter](screenshots/pic2.png)
+![Campus Environment](screenshots/pic3.png)
+
 
 | Enemy Type | Design Purpose |
 |---|---|
@@ -67,6 +71,8 @@ Armored enemies visually lose their protective equipment at specific health thre
 Boss encounters introduce multiple attack patterns and additional enemy threats.
 
 ### 3. Level Design
+![Campus Environment](screenshots/pc5.png)
+![Campus Environment](screenshots/pc6.png)
 
 The playable environment recreates Hanoi University in a low-poly 3D style.
 
