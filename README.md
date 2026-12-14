@@ -151,7 +151,7 @@ Faculty of Information Technology — Hanoi University
 
 | Document | Description |
 |---|---|
-| [Game Design Document](docs/Game-Design-Document.pdf) | Game concepts, mechanics, systems, and design direction |
+| [Game Design Document](docs/PROPOSAL DỰ ÁN GAME_ VANDIROR_ FRONTIERS.docx) | Game concepts, mechanics, systems, and design direction |
 | [Project Presentation](https://drive.google.com/file/d/1LlpovzB7PJ5nxDgZEt2PFSzGcXW5EgZB/view?usp=drive_link) | Project overview and development presentation |
 
 ## Project Availability
