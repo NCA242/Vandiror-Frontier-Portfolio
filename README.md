@@ -147,6 +147,13 @@ Additional concepts such as inventory, loot, extraction, and mission systems wer
 20 Years FIT Competition  
 Faculty of Information Technology — Hanoi University
 
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| [Game Design Document](docs/Game-Design-Document.pdf) | Game concepts, mechanics, systems, and design direction |
+| [Project Presentation](https://drive.google.com/file/d/1LlpovzB7PJ5nxDgZEt2PFSzGcXW5EgZB/view?usp=drive_link) | Project overview and development presentation |
+
 ## Project Availability
 
 This repository serves as a game design and development portfolio.
