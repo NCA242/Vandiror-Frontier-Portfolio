@@ -175,3 +175,26 @@ This repository does not distribute the original game's proprietary assets or th
 - [GitHub](https://github.com/NCA242)
 - [LinkedIn](https://www.linkedin.com/in/c%C3%B4ng-anh-nguy%E1%BB%85n-884b3a455/)
 - Email: conganhlotus242@gmail.com
+
+
+## Gameplay Systems & Code Samples
+
+Selected gameplay scripts and technical breakdowns
+are available for portfolio review.
+
+| System | Design & Technical Focus |
+|---|---|
+| [Player Combat & Dash](code-samples/01-player-combat-and-dash/) | Responsive movement, ability interactions, and game feel. |
+| [Health & Armor](code-samples/02-health-and-armor/) | Layered damage, enemy durability, and combat feedback. |
+| [Boss Encounter](code-samples/03-boss-encounter/) | Attack selection, difficulty progression, and encounter balancing. |
+| [Elite Enemy AI](code-samples/04-elite-enemy-ai/) | Enemy behavior, distance management, summoning, and counterplay. |
+
+[**Explore all gameplay code samples**](code-samples/)
+
+Each sample includes a breakdown of its design objectives,
+gameplay mechanics, configurable parameters,
+technical implementation, and my contributions.
+
+The included scripts represent selected parts of the
+original Unity project and are not intended to run
+independently.
