@@ -142,10 +142,26 @@ Additional concepts such as inventory, loot, extraction, and mission systems wer
 
 ## Achievement
 
-**Determination Award**
+🏆 **Determination Award — 20 Years FIT Competition**
 
-20 Years FIT Competition  
-Faculty of Information Technology — Hanoi University
+- **Organizer:** Faculty of Information Technology, Hanoi University (HANU).
+- **Project:** Vandiror: Frontier.
+- **Development:** Solo project completed within one month.
+- **Recognition:** Determination Award.
+
+This achievement reflects my commitment to game development,
+independent learning, creative problem-solving, and the ability
+to deliver a playable game within a limited timeframe.
+
+### Award Certificate
+
+<p align="center">
+  <img src="docs/Award-Certificate.jpg" alt="Determination Award Certificate" width="650">
+</p>
+
+<p align="center">
+  <em>Determination Award — 20 Years FIT Competition, Hanoi University.</em>
+</p>
 
 ## Project Documentation
 
